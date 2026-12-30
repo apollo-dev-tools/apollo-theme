@@ -8,7 +8,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from common import APPS, CLONE_APPS, MONOREPO  # noqa: E402
 import check  # noqa: E402
 
-CLONE_COMMAND = '[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"'
+CLONE_COMMAND = '[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"'
 REMOVE_CLONE = 'rm -rf "$HOME/.config/apollo-theme"'
 REMOVAL_FORMS = (
     'rm -rf "$HOME/.config/apollo-theme"',
@@ -50,17 +50,17 @@ def valid_readme(slug: str, *, clone: str = CLONE_COMMAND, uninstall: str = "rm 
     header = f"""<h1 align="center">{app['name']} Apollo Theme</h1>
 
 <p align="center">
-  <a href="{MONOREPO}/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main"></a>
-  <a href="{MONOREPO}/releases"><img alt="Release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter={slug}-v*"></a>
+  <a href="{MONOREPO}/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main"></a>
+  <a href="{MONOREPO}/releases"><img alt="Release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter={slug}-v*"></a>
   <a href="{MONOREPO}/blob/main/{slug}/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-b8bb26"></a>
   <img alt="Target" src="https://img.shields.io/badge/{app['badge_fragment']}83a598">
   <img alt="Palette" src="https://img.shields.io/badge/palette-canonical-fabd2f">
-  <a href="https://apollo-theme.github.io/"><img alt="Preview" src="https://img.shields.io/badge/preview-site-d3869b"></a>
+  <a href="https://apollo-dev-tools.github.io/"><img alt="Preview" src="https://img.shields.io/badge/preview-site-d3869b"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-{slug}"><img alt="Simulated preview of Apollo Dark" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/{slug}.svg"></a>
-  <a href="https://apollo-theme.github.io/#app-{slug}-light"><img alt="Simulated preview of Apollo Light" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/{slug}-light.svg"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-{slug}"><img alt="Simulated preview of Apollo Dark" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/{slug}.svg"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-{slug}-light"><img alt="Simulated preview of Apollo Light" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/{slug}-light.svg"></a>
 </p>
 
 Both Apollo Dark and Apollo Light are included.
@@ -98,7 +98,7 @@ class ReadmeContractTests(unittest.TestCase):
 
     def test_missing_shared_clone_command_fails(self):
         with self.assertRaisesRegex(ValueError, "shared clone install command"):
-            run("bat", valid_readme("bat", clone='git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"'))
+            run("bat", valid_readme("bat", clone='git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"'))
 
     def test_clone_removal_inside_uninstall_fails(self):
         with self.assertRaisesRegex(ValueError, "Uninstall"):
@@ -129,7 +129,7 @@ class ReadmeContractTests(unittest.TestCase):
 
     def test_old_workflow_and_release_badges_fail(self):
         readme = valid_readme("bat")
-        old = readme.replace("status/apollo-theme/apollo-theme/ci.yml", "status/apollo-theme/apollo-theme/check.yml")
+        old = readme.replace("status/apollo-dev-tools/apollo-theme/ci.yml", "status/apollo-dev-tools/apollo-theme/check.yml")
         with self.assertRaisesRegex(ValueError, "workflow badge"):
             run("bat", old)
         old = readme.replace("?filter=bat-v", "?filter=xcode-v")
@@ -156,17 +156,17 @@ class ReadmeContractTests(unittest.TestCase):
             run("bat", readme.replace(f"{MONOREPO}/blob/main/bat/LICENSE", f"{MONOREPO}/blob/main/LICENSE"))
 
     def test_per_app_repository_urls_fail_everywhere(self):
-        dead = "https://github.com/apollo-theme/bat-apollo-theme"
-        for slug in ("bat", "xcode"):
+        old, new = (f"https://github.com/{organization}/bat-apollo-theme" for organization in ("apollo" + "-theme", "apollo-dev-tools"))
+        for slug, dead in (("bat", old), ("xcode", old), ("bat", new), ("xcode", new)):
             readme = valid_readme(slug)
             for source in ("readme", "claude", "metadata"):
                 texts = {"readme": readme, "claude": "", "metadata": ""}
                 texts[source] += f"\nSee {dead}/releases.\n"
-                with self.subTest(slug=slug, source=source), self.assertRaisesRegex(ValueError, "bat-apollo-theme"):
+                with self.subTest(slug=slug, source=source, dead=dead), self.assertRaisesRegex(ValueError, "bat-apollo-theme"):
                     run(slug, texts["readme"], claude=texts["claude"], metadata=texts["metadata"])
 
     def test_monorepo_and_site_urls_are_not_dead(self):
-        run("bat", valid_readme("bat"), claude=f"{MONOREPO}/tree/main/bat and https://github.com/apollo-theme/apollo-theme.github.io")
+        run("bat", valid_readme("bat"), claude=f"{MONOREPO}/tree/main/bat and https://github.com/apollo-dev-tools/apollo-dev-tools.github.io")
 
     def test_every_removal_form_is_rejected_outside_remove_section(self):
         for form in REMOVAL_FORMS:

@@ -167,8 +167,8 @@ class CiTests(unittest.TestCase):
     def test_vscode_package_points_at_monorepo(self):
         package = json.loads((ROOT / "vscode" / "package.json").read_text(encoding="utf-8"))
         script = package["scripts"]["package"]
-        self.assertIn("--baseContentUrl https://github.com/apollo-theme/apollo-theme/blob/main/vscode", script)
-        self.assertIn("--baseImagesUrl https://raw.githubusercontent.com/apollo-theme/apollo-theme/main/vscode", script)
+        self.assertIn("--baseContentUrl https://github.com/apollo-dev-tools/apollo-theme/blob/main/vscode", script)
+        self.assertIn("--baseImagesUrl https://raw.githubusercontent.com/apollo-dev-tools/apollo-theme/main/vscode", script)
 
     def test_layout_rejects_nested_github(self):
         with tempfile.TemporaryDirectory() as temp:

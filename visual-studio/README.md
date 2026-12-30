@@ -3,17 +3,17 @@
 <p align="center">Apollo brings warm, high-contrast dark and light palettes to Visual Studio 2022+ across the editor, environment chrome, and output surfaces.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-visual-studio"><img alt="Preview" src="https://img.shields.io/badge/Preview-open-fabd2f?style=flat-square&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;color=b8bb26&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=visual-studio"><img alt="Latest release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=visual-studio-v*&amp;display_name=tag&amp;sort=semver&amp;style=flat-square&amp;label=Release&amp;color=83a598&amp;labelColor=141617"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-visual-studio"><img alt="Preview" src="https://img.shields.io/badge/Preview-open-fabd2f?style=flat-square&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;color=b8bb26&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=visual-studio"><img alt="Latest release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=visual-studio-v*&amp;display_name=tag&amp;sort=semver&amp;style=flat-square&amp;label=Release&amp;color=83a598&amp;labelColor=141617"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8ec07c?style=flat-square&amp;labelColor=141617"></a>
   <a href="https://visualstudio.microsoft.com/"><img alt="Target: Visual Studio 2022+" src="https://img.shields.io/badge/target-Visual%20Studio%202022%2B-d3869b?style=flat-square&amp;labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-fabd2f?style=flat-square&amp;labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-visual-studio"><img alt="Simulated preview of Apollo in Visual Studio" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/visual-studio.svg" width="960"></a>
-  <a href="https://apollo-theme.github.io/#app-visual-studio-light"><img alt="Simulated preview of Apollo Light in Visual Studio" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/visual-studio-light.svg" width="960"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-visual-studio"><img alt="Simulated preview of Apollo in Visual Studio" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/visual-studio.svg" width="960"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-visual-studio-light"><img alt="Simulated preview of Apollo Light in Visual Studio" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/visual-studio-light.svg" width="960"></a>
 </p>
 <p align="center"><sub><strong>Simulated preview.</strong> Application chrome and typography may vary; follow the visual checks below against the canonical palette.</sub></p>
 
@@ -34,13 +34,13 @@ The public **Apollo Dark** variant keeps the existing unsuffixed identity in `th
 Clone the Apollo Theme repository once; the command is safe to rerun (Git Bash or WSL on Windows):
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 The theme sources are then at `~/.config/apollo-theme/visual-studio/themes/Apollo.vstheme` (Apollo Dark) and `~/.config/apollo-theme/visual-studio/themes/Apollo Light.vstheme` (Apollo Light). To skip the clone, download a single file instead:
 
-- https://raw.githubusercontent.com/apollo-theme/apollo-theme/main/visual-studio/themes/Apollo.vstheme
-- https://raw.githubusercontent.com/apollo-theme/apollo-theme/main/visual-studio/themes/Apollo%20Light.vstheme
+- https://raw.githubusercontent.com/apollo-dev-tools/apollo-theme/main/visual-studio/themes/Apollo.vstheme
+- https://raw.githubusercontent.com/apollo-dev-tools/apollo-theme/main/visual-studio/themes/Apollo%20Light.vstheme
 
 Then load it through a temporary Color Theme Designer project:
 

@@ -164,7 +164,7 @@ def check_layout() -> None:
 
 def check_source_pin(root: Path = ROOT) -> None:
     pin = json.loads((root / "palette" / "SOURCE.json").read_text(encoding="utf-8"))
-    if pin.get("repository") != "https://github.com/apollo-theme/apollo-palette" or not re.fullmatch(r"[0-9a-f]{40}", pin.get("commit", "")):
+    if pin.get("repository") != "https://github.com/apollo-dev-tools/apollo-palette" or not re.fullmatch(r"[0-9a-f]{40}", pin.get("commit", "")):
         raise ValueError("SOURCE.json: repository or commit invalid")
     for name in ("apollo.json", "apollo-light.json"):
         if hashlib.sha256((root / "palette" / name).read_bytes()).hexdigest() != pin["sha256"].get(name):
@@ -357,7 +357,7 @@ def forbidden_identity_terms(slug: str, text: str) -> list[str]:
     return list(dict.fromkeys(forbidden))
 
 
-SHARED_CLONE_COMMAND = '[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"'
+SHARED_CLONE_COMMAND = '[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"'
 SHARED_CLONE_TARGET = re.compile(
     r"""["']?(?:\$HOME|\$\{HOME\}|\$env:HOME|\$env:USERPROFILE|~)[/\\]\.config[/\\]apollo-theme[/\\]?["']?""",
     re.IGNORECASE,
@@ -366,7 +366,7 @@ COMMAND_SEPARATOR = re.compile(r"&&|\|\||\$\(|[;|&`()\n]")
 POWERSHELL_RECURSE = re.compile(r"-rec(?:u(?:r(?:s(?:e)?)?)?)?(?::\$true)?", re.IGNORECASE)
 REMOVE_SHARED_CLONE_HEADING = "Remove the shared clone"
 PREAMBLE = "(preamble)"
-DEAD_REPOSITORY_URL = re.compile(r"github\.com/apollo-theme/[a-z0-9-]+-apollo-theme", re.IGNORECASE)
+DEAD_REPOSITORY_URL = re.compile(r"github\.com/apollo-(?:theme|dev-tools)/[a-z0-9-]+-apollo-theme", re.IGNORECASE)
 
 
 def _rm_removes_clone(arguments: list[str]) -> bool:
@@ -467,14 +467,14 @@ def check_readme_contract(slug: str, readme: str | None = None, *, claude: str |
         f"<h1 align=\"center\">{app['name']} Apollo Themes</h1>",
     )
     required_fragments = {
-        "workflow badge": "img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml",
-        "release badge": f"img.shields.io/github/v/release/apollo-theme/apollo-theme?filter={slug}-v*",
+        "workflow badge": "img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml",
+        "release badge": f"img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter={slug}-v*",
         "preview badge": 'alt="Preview"',
         "canonical palette badge": "img.shields.io/badge/palette-canonical-",
-        "dark preview image": f"raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/{slug}.svg",
-        "dark website deep link": f"https://apollo-theme.github.io/#app-{slug}",
-        "light preview image": f"raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/{slug}-light.svg",
-        "light website deep link": f"https://apollo-theme.github.io/#app-{slug}-light",
+        "dark preview image": f"raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/{slug}.svg",
+        "dark website deep link": f"https://apollo-dev-tools.github.io/#app-{slug}",
+        "light preview image": f"raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/{slug}-light.svg",
+        "light website deep link": f"https://apollo-dev-tools.github.io/#app-{slug}-light",
         "light variant name": "Apollo Light",
         "simulation caption": "simulated preview",
     }

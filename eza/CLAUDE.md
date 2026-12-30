@@ -1,6 +1,6 @@
 # eza Apollo theme development
 
-- This app lives at `eza/` in the `apollo-theme/apollo-theme` monorepo (<https://github.com/apollo-theme/apollo-theme/tree/main/eza>). It is validated by the root CI job `eza`.
+- This app lives at `eza/` in the `apollo-dev-tools/apollo-theme` monorepo (<https://github.com/apollo-dev-tools/apollo-theme/tree/main/eza>). It is validated by the root CI job `eza`.
 - `palette/apollo.json` and `palette/apollo-light.json` are this app's own exact snapshots of the canonical palettes. Update pinned SHA-256 values only when deliberately refreshing them.
 - It runs standalone from its folder: `cd eza && python3 scripts/generate.py --check && python3 -m unittest discover -s tests`.
 - Edit `scripts/generate.py`, not generated root `theme.yml` or `light/theme.yml`.

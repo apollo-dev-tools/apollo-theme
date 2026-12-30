@@ -556,15 +556,15 @@ Apollo Dark after unmatched close
         missing_preview_links = [
             link
             for link in (
-                "https://apollo-theme.github.io/#app-sonicterm-dark",
-                "https://apollo-theme.github.io/#app-sonicterm-light",
+                "https://apollo-dev-tools.github.io/#app-sonicterm-dark",
+                "https://apollo-dev-tools.github.io/#app-sonicterm-light",
             )
             if link not in parent
         ]
         missing_folder_links = [
             slug
             for slug in SLUGS
-            if f"https://github.com/apollo-theme/apollo-theme/tree/main/{slug})" not in parent
+            if f"https://github.com/apollo-dev-tools/apollo-theme/tree/main/{slug})" not in parent
         ]
         missing_app_previews = [
             preview
@@ -572,9 +572,9 @@ Apollo Dark after unmatched close
             for preview in (f"previews/{slug}.svg", f"previews/{slug}-light.svg")
             if preview not in parent
         ]
-        missing_palette_repository = "https://github.com/apollo-theme/apollo-palette" not in parent
+        missing_palette_repository = "https://github.com/apollo-dev-tools/apollo-palette" not in parent
         retired_repository_urls = sorted(
-            set(re.findall(r"github\.com/apollo-theme/[\w.-]+-apollo-theme\b", parent))
+            set(re.findall(r"github\.com/apollo-(?:theme|dev-tools)/[\w.-]+-apollo-theme\b", parent))
             | set(re.findall(r"\]\(\.?/?[\w-]+-apollo-theme/?\)", parent))
         )
         if (

@@ -3,30 +3,30 @@
 <p align="center">Apollo gives bat a warm, high-contrast syntax view with focused TextMate scope mappings.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-bat"><img alt="Preview" src="https://img.shields.io/badge/status-Preview-fabd2f?style=flat-square&labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&style=flat-square&label=CI&labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=bat"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=bat-v*&display_name=tag&sort=semver&style=flat-square&label=Release&color=d3869b&labelColor=141617"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-bat"><img alt="Preview" src="https://img.shields.io/badge/status-Preview-fabd2f?style=flat-square&labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&style=flat-square&label=CI&labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=bat"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=bat-v*&display_name=tag&sort=semver&style=flat-square&label=Release&color=d3869b&labelColor=141617"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-b8bb26?style=flat-square&labelColor=141617"></a>
   <a href="https://github.com/sharkdp/bat"><img alt="Theme for bat" src="https://img.shields.io/badge/app-bat-83a598?style=flat-square&labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-8ec07c?style=flat-square&labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-bat"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/bat.svg" alt="Simulated bat Apollo Dark preview"></a>
-  <a href="https://apollo-theme.github.io/#app-bat-light"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/bat-light.svg" alt="Simulated bat Apollo Light preview"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-bat"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/bat.svg" alt="Simulated bat Apollo Dark preview"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-bat-light"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/bat-light.svg" alt="Simulated bat Apollo Light preview"></a>
 </p>
 <p align="center"><em>Simulated preview. Syntax grammar, terminal, and font rendering may vary.</em></p>
 
 Apollo Dark preserves the existing `Apollo.tmTheme`, `BAT_THEME=Apollo`, and `Apollo` selector for compatibility. Apollo Light is its explicit light companion in `Apollo Light.tmTheme` and the `Apollo Light` selector. Both themes distinguish common syntax, markup, and diff scopes while leaving your bat configuration untouched until you explicitly select one.
 
-Source: <https://github.com/apollo-theme/apollo-theme/tree/main/bat>
+Source: <https://github.com/apollo-dev-tools/apollo-theme/tree/main/bat>
 
 ## Install
 
 Clone the shared Apollo Theme checkout once; it is reused by every app that reads from `~/.config/apollo-theme`:
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 Then copy each theme only when that destination is unused. The ownership ledger in bat's themes directory records the name and exact installed hash of files this install created, so nothing is written inside the shared clone; pre-existing themes are never overwritten or claimed:

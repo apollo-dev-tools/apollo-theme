@@ -13,8 +13,8 @@
     AliasesToExport = @()
     PrivateData = @{
         PSData = @{
-            ProjectUri = 'https://github.com/apollo-theme/apollo-theme/tree/main/powershell'
-            LicenseUri = 'https://github.com/apollo-theme/apollo-theme/blob/main/powershell/LICENSE'
+            ProjectUri = 'https://github.com/apollo-dev-tools/apollo-theme/tree/main/powershell'
+            LicenseUri = 'https://github.com/apollo-dev-tools/apollo-theme/blob/main/powershell/LICENSE'
             Tags = @('Apollo', 'Theme', 'PSReadLine')
         }
     }

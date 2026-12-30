@@ -52,7 +52,7 @@ class SyncPaletteTests(unittest.TestCase):
                     self.assertEqual(DARK, (target / "palette" / "apollo.json").read_bytes())
                     self.assertEqual(LIGHT, (target / "palette" / "apollo-light.json").read_bytes())
             pin = json.loads((root / "palette" / "SOURCE.json").read_text(encoding="utf-8"))
-            self.assertEqual("https://github.com/apollo-theme/apollo-palette", pin["repository"])
+            self.assertEqual("https://github.com/apollo-dev-tools/apollo-palette", pin["repository"])
             self.assertEqual(sha, pin["commit"])
             self.assertEqual(
                 {"apollo.json": hashlib.sha256(DARK).hexdigest(), "apollo-light.json": hashlib.sha256(LIGHT).hexdigest()},

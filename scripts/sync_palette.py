@@ -11,7 +11,7 @@ from pathlib import Path
 
 from common import ROOT, SLUGS
 
-PALETTE_REPOSITORY = "https://github.com/apollo-theme/apollo-palette"
+PALETTE_REPOSITORY = "https://github.com/apollo-dev-tools/apollo-palette"
 PALETTE_FILES = ("apollo.json", "apollo-light.json")
 
 

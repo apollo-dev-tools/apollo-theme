@@ -525,7 +525,7 @@ Visible after
         self.assertEqual(
             {
                 "type": "git",
-                "url": "https://github.com/apollo-theme/apollo-theme.git",
+                "url": "https://github.com/apollo-dev-tools/apollo-theme.git",
                 "directory": "firefox",
             },
             self.package["repository"],

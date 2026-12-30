@@ -35,7 +35,7 @@ APPS = {
 
 SLUGS = tuple(APPS)
 CLONE_APPS = ("vim", "nvim", "tmux", "rmux", "powershell", "bat", "eza")
-MONOREPO = "https://github.com/apollo-theme/apollo-theme"
+MONOREPO = "https://github.com/apollo-dev-tools/apollo-theme"
 
 FORBIDDEN_LINEAGE_PHRASES = (
     "gruvbox",

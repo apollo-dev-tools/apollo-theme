@@ -2,7 +2,7 @@
 
 ## Location
 
-This app lives at `alacritty/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme/tree/main/alacritty). It keeps its own exact snapshots of the root palettes in `palette/`, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `alacritty`. **Apollo Dark** is the public name for the unsuffixed `apollo.toml` compatibility fragment; **Apollo Light** uses `apollo-light.toml`.
+This app lives at `alacritty/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme/tree/main/alacritty). It keeps its own exact snapshots of the root palettes in `palette/`, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `alacritty`. **Apollo Dark** is the public name for the unsuffixed `apollo.toml` compatibility fragment; **Apollo Light** uses `apollo-light.toml`.
 
 ## Architecture
 

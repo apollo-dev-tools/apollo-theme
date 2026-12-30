@@ -3,17 +3,17 @@
 <p align="center">Apollo brings warm, high-contrast dark and light colorschemes to Vim with broad native highlighting, exact terminal colors, and truecolor or xterm-256 support.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-vim"><img alt="Preview" src="https://img.shields.io/badge/Preview-open-fabd2f?style=flat-square&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;color=b8bb26&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=vim"><img alt="Latest release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=vim-v*&amp;style=flat-square&amp;label=Release&amp;color=83a598&amp;labelColor=141617"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-vim"><img alt="Preview" src="https://img.shields.io/badge/Preview-open-fabd2f?style=flat-square&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;color=b8bb26&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=vim"><img alt="Latest release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=vim-v*&amp;style=flat-square&amp;label=Release&amp;color=83a598&amp;labelColor=141617"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8ec07c?style=flat-square&amp;labelColor=141617"></a>
   <a href="https://www.vim.org/"><img alt="Target: Vim" src="https://img.shields.io/badge/target-Vim-d3869b?style=flat-square&amp;labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-fabd2f?style=flat-square&amp;labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-vim"><img alt="Simulated preview of Apollo in Vim" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/vim.svg" width="960"></a>
-  <a href="https://apollo-theme.github.io/#app-vim-light"><img alt="Simulated preview of Apollo Light in Vim" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/vim-light.svg" width="960"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-vim"><img alt="Simulated preview of Apollo in Vim" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/vim.svg" width="960"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-vim-light"><img alt="Simulated preview of Apollo Light in Vim" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/vim-light.svg" width="960"></a>
 </p>
 <p align="center"><sub><strong>Simulated preview.</strong> Font, terminal, and syntax rendering may vary; Apollo supplies both GUI colors and xterm-256 fallbacks.</sub></p>
 
@@ -28,10 +28,10 @@ The public **Apollo Dark** variant uses the existing `apollo` colorscheme and un
 
 ## Install
 
-Apollo lives in the `vim/` folder of [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). Clone it once into the shared location (this is a no-op when the clone already exists):
+Apollo lives in the `vim/` folder of [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). Clone it once into the shared location (this is a no-op when the clone already exists):
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 Then add the `vim/` folder to Vim's runtime path and select Apollo Dark in `~/.vimrc`:
@@ -49,7 +49,7 @@ A plugin manager can load the same folder instead. It clones into its own plugin
 
 ```vim
 call plug#begin()
-Plug 'apollo-theme/apollo-theme', { 'rtp': 'vim' }
+Plug 'apollo-dev-tools/apollo-theme', { 'rtp': 'vim' }
 call plug#end()
 ```
 

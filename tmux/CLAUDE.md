@@ -1,6 +1,6 @@
 # tmux Apollo theme development
 
-- This app lives at `tmux/` in the `apollo-theme/apollo-theme` monorepo (<https://github.com/apollo-theme/apollo-theme/tree/main/tmux>). It is validated by the root CI job `tmux`.
+- This app lives at `tmux/` in the `apollo-dev-tools/apollo-theme` monorepo (<https://github.com/apollo-dev-tools/apollo-theme/tree/main/tmux>). It is validated by the root CI job `tmux`.
 - `palette/apollo.json` and `palette/apollo-light.json` are this app's own exact snapshots of the canonical palettes. Update pinned SHA-256 values only when deliberately refreshing them.
 - It runs standalone from its folder: `cd tmux && python3 scripts/generate.py --check && python3 -m unittest discover -s tests`.
 - Edit `scripts/generate.py`, not generated `apollo.tmux` or `apollo-light.tmux`.

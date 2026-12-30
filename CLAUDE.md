@@ -4,17 +4,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project shape
 
-This is the Apollo Theme monorepo, `apollo-theme/apollo-theme`. It is one of three repositories in the `apollo-theme` organization:
+This is the Apollo Theme monorepo, `apollo-dev-tools/apollo-theme`. It is one of three repositories in the `apollo-dev-tools` organization:
 
-- [`apollo-theme/apollo-palette`](https://github.com/apollo-theme/apollo-palette) is the source of truth for both palettes and documents why and how each color was picked. The dark palette derives from SonicTerm's higher-contrast Gruvbox Dark Hard variant; the light palette is the accessibility-hardened Gruvbox Light Hard. Do not substitute the unrelated 46-color palette also named Apollo or the obsolete mixed palette in `dot-configs/themes/apollo/`.
-- `apollo-theme/apollo-theme` (this repository) holds every application integration.
-- [`apollo-theme/apollo-theme.github.io`](https://github.com/apollo-theme/apollo-theme.github.io) is the preview site at https://apollo-theme.github.io/ and owns all generated app preview SVGs. It is a peer repository, not part of this checkout, and is pinned to the revisions it renders by its own `SOURCE.json`.
+- [`apollo-dev-tools/apollo-palette`](https://github.com/apollo-dev-tools/apollo-palette) is the source of truth for both palettes and documents why and how each color was picked. The dark palette derives from SonicTerm's higher-contrast Gruvbox Dark Hard variant; the light palette is the accessibility-hardened Gruvbox Light Hard. Do not substitute the unrelated 46-color palette also named Apollo or the obsolete mixed palette in `dot-configs/themes/apollo/`.
+- `apollo-dev-tools/apollo-theme` (this repository) holds every application integration.
+- [`apollo-dev-tools/apollo-dev-tools.github.io`](https://github.com/apollo-dev-tools/apollo-dev-tools.github.io) is the preview site at https://apollo-dev-tools.github.io/ and owns all generated app preview SVGs. It is a peer repository, not part of this checkout, and is pinned to the revisions it renders by its own `SOURCE.json`.
 
 `palette/apollo.json` and `palette/apollo-light.json` here are a pinned copy of apollo-palette, not the source of truth. `palette/SOURCE.json` records the apollo-palette repository, commit, and SHA-256 of both files; `scripts/check.py` fails if the bytes drift from the pin. Never hand-edit the root palette; change apollo-palette and sync.
 
 The 17 app folders are listed in `APPS` in `scripts/common.py`: `sonicterm`, `windows-terminal`, `firefox`, `vscode`, `visual-studio`, `vim`, `nvim`, `xcode`, `tmux`, `rmux`, `powershell`, `bat`, `eza`, `wezterm`, `iterm2`, `apple-terminal`, `alacritty`. They are ordinary tracked folders (no submodules). Each folder stays standalone: its own `README.md`, `CLAUDE.md`, `LICENSE`, exact Dark and Light palette snapshots, generator, checker, and tests, so `cd <slug> && python3 scripts/generate.py --check` works without the root scripts. Native artifacts and app semantics belong to that folder. Existing `Apollo` / `apollo` names and unsuffixed files always mean the dark compatibility variant; light uses `Apollo Light` / `apollo-light`.
 
-Vim, Neovim, tmux, RMUX, PowerShell, bat, and eza (`CLONE_APPS`) install from one shared clone at `~/.config/apollo-theme`, created by the idempotent line `[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"`. Copy and import apps take files from that clone, VS Code packages locally from it, and Firefox installs from `releases?q=firefox`. Keep app READMEs consistent with this model.
+Vim, Neovim, tmux, RMUX, PowerShell, bat, and eza (`CLONE_APPS`) install from one shared clone at `~/.config/apollo-theme`, created by the idempotent line `[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"`. Copy and import apps take files from that clone, VS Code packages locally from it, and Firefox installs from `releases?q=firefox`. Keep app READMEs consistent with this model.
 
 ## Palette flow
 

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project shape
 
-This is the Apollo Theme monorepo, `apollo-dev-tools/apollo-theme`. It is one of three repositories in the `apollo-dev-tools` organization:
+This is the Apollo Theme monorepo, `apollo-dev-tools/apollo-theme`. It is one of the three Apollo Theme repositories in the `apollo-dev-tools` organization:
 
 - [`apollo-dev-tools/apollo-palette`](https://github.com/apollo-dev-tools/apollo-palette) is the source of truth for both palettes and documents why and how each color was picked. The dark palette derives from SonicTerm's higher-contrast Gruvbox Dark Hard variant; the light palette is the accessibility-hardened Gruvbox Light Hard. Do not substitute the unrelated 46-color palette also named Apollo or the obsolete mixed palette in `dot-configs/themes/apollo/`.
 - `apollo-dev-tools/apollo-theme` (this repository) holds every application integration.

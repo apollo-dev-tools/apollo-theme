@@ -1,6 +1,6 @@
 # Vim Apollo Theme
 
-This app lives at `vim/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). It keeps its own palette snapshot and runs standalone; the root CI job `vim` validates it.
+This app lives at `vim/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). It keeps its own palette snapshot and runs standalone; the root CI job `vim` validates it.
 
 ## Commands
 

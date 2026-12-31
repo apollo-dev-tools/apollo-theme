@@ -1,6 +1,6 @@
 # Apollo Theme for VS Code
 
-This app lives at `vscode/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). It is a VS Code color-theme extension containing Apollo and Apollo Light, keeps its own palette snapshot, runs standalone from this folder without the rest of the monorepo, and is validated by the root CI job `vscode`. `palette/apollo.json` and `palette/apollo-light.json` are exact canonical snapshots; never hand-edit generated theme JSON or substitute colors from older local extensions.
+This app lives at `vscode/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). It is a VS Code color-theme extension containing Apollo and Apollo Light, keeps its own palette snapshot, runs standalone from this folder without the rest of the monorepo, and is validated by the root CI job `vscode`. `palette/apollo.json` and `palette/apollo-light.json` are exact canonical snapshots; never hand-edit generated theme JSON or substitute colors from older local extensions.
 
 ## Commands
 

@@ -46,7 +46,7 @@ class LayoutTests(unittest.TestCase):
     def test_clone_apps_and_monorepo(self):
         self.assertEqual(("vim", "nvim", "tmux", "rmux", "powershell", "bat", "eza"), CLONE_APPS)
         self.assertTrue(set(CLONE_APPS) <= set(SLUGS))
-        self.assertEqual("https://github.com/apollo-theme/apollo-theme", MONOREPO)
+        self.assertEqual("https://github.com/apollo-dev-tools/apollo-theme", MONOREPO)
 
     def test_readme_blocks_returns_fenced_bodies_after_marker(self):
         text = (

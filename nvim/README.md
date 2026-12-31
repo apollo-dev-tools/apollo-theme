@@ -3,17 +3,17 @@
 <p align="center">Apollo brings warm, high-contrast dark and light colorschemes to Neovim with native UI, syntax, diagnostic, LSP, Tree-sitter, and terminal coverage.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-nvim"><img alt="Preview" src="https://img.shields.io/badge/Preview-open-fabd2f?style=flat-square&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;color=b8bb26&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=nvim"><img alt="Latest release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=nvim-v*&amp;style=flat-square&amp;label=Release&amp;color=83a598&amp;labelColor=141617"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-nvim"><img alt="Preview" src="https://img.shields.io/badge/Preview-open-fabd2f?style=flat-square&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;color=b8bb26&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=nvim"><img alt="Latest release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=nvim-v*&amp;style=flat-square&amp;label=Release&amp;color=83a598&amp;labelColor=141617"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-8ec07c?style=flat-square&amp;labelColor=141617"></a>
   <a href="https://neovim.io/"><img alt="Target: Neovim" src="https://img.shields.io/badge/target-Neovim-d3869b?style=flat-square&amp;labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-fabd2f?style=flat-square&amp;labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-nvim"><img alt="Simulated preview of Apollo in Neovim" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/nvim.svg" width="960"></a>
-  <a href="https://apollo-theme.github.io/#app-nvim-light"><img alt="Simulated preview of Apollo Light in Neovim" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/nvim-light.svg" width="960"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-nvim"><img alt="Simulated preview of Apollo in Neovim" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/nvim.svg" width="960"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-nvim-light"><img alt="Simulated preview of Apollo Light in Neovim" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/nvim-light.svg" width="960"></a>
 </p>
 <p align="center"><sub><strong>Simulated preview.</strong> Font, terminal, and syntax rendering may vary; Apollo remains native and plugin-neutral.</sub></p>
 
@@ -28,7 +28,7 @@ The public **Apollo Dark** variant uses the existing `apollo` colorscheme and un
 
 ## Install
 
-Apollo lives in the `nvim/` folder of [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme).
+Apollo lives in the `nvim/` folder of [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme).
 
 ### lazy.nvim
 
@@ -36,7 +36,7 @@ Add this plugin spec and run `:Lazy sync`. lazy.nvim clones the repository into 
 
 <!-- smoke:lazy -->
 ```lua
-{ 'apollo-theme/apollo-theme', lazy = false, priority = 1000, config = function(plugin) vim.opt.rtp:append(plugin.dir .. "/nvim"); vim.cmd.colorscheme("apollo") end }
+{ 'apollo-dev-tools/apollo-theme', lazy = false, priority = 1000, config = function(plugin) vim.opt.rtp:append(plugin.dir .. "/nvim"); vim.cmd.colorscheme("apollo") end }
 ```
 
 Replace `"apollo"` with `"apollo-light"` for Apollo Light.
@@ -46,7 +46,7 @@ Replace `"apollo"` with `"apollo-light"` for Apollo Light.
 Clone the repository once into the shared location (this is a no-op when the clone already exists):
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 Then add the `nvim/` folder to the runtime path and select Apollo Dark in `init.lua`:

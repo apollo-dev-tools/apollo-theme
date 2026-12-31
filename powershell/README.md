@@ -3,17 +3,17 @@
 <p align="center">Apollo brings warm, high-contrast semantic color to PowerShell and PSReadLine.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-powershell"><img alt="Preview" src="https://img.shields.io/badge/status-Preview-fabd2f?style=flat-square&labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&style=flat-square&label=CI&labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=powershell"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=powershell-v*&display_name=tag&sort=semver&style=flat-square&label=Release&color=d3869b&labelColor=141617"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-powershell"><img alt="Preview" src="https://img.shields.io/badge/status-Preview-fabd2f?style=flat-square&labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&style=flat-square&label=CI&labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=powershell"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=powershell-v*&display_name=tag&sort=semver&style=flat-square&label=Release&color=d3869b&labelColor=141617"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-b8bb26?style=flat-square&labelColor=141617"></a>
   <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell 7.2 or newer" src="https://img.shields.io/badge/PowerShell-7.2%2B-83a598?style=flat-square&logo=powershell&logoColor=white&labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-8ec07c?style=flat-square&labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-powershell"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/powershell.svg" alt="Simulated PowerShell Apollo Dark preview"></a>
-  <a href="https://apollo-theme.github.io/#app-powershell-light"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/powershell-light.svg" alt="Simulated PowerShell Apollo Light preview"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-powershell"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/powershell.svg" alt="Simulated PowerShell Apollo Dark preview"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-powershell-light"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/powershell-light.svg" alt="Simulated PowerShell Apollo Light preview"></a>
 </p>
 <p align="center"><em>Simulated preview. Terminal, font, and PSReadLine rendering may vary.</em></p>
 
@@ -21,10 +21,10 @@ Apollo Dark remains the compatibility default for unsuffixed `Enable-ApolloTheme
 
 ## Install
 
-Apollo lives in the `powershell/` folder of [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). Clone it once into the shared location (this is a no-op when the clone already exists; on Windows run it from Git Bash or any POSIX shell):
+Apollo lives in the `powershell/` folder of [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). Clone it once into the shared location (this is a no-op when the clone already exists; on Windows run it from Git Bash or any POSIX shell):
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 Cloning does not edit `$PROFILE`. To load Apollo Dark in every new session, append the import and activation lines to your profile:

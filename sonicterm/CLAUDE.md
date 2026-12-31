@@ -2,7 +2,7 @@
 
 ## Location
 
-This app lives at `sonicterm/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme/tree/main/sonicterm). It keeps its own exact snapshots of the root palettes in `palette/`, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `sonicterm`. **Apollo Dark** is the public name for the unsuffixed `Apollo` compatibility theme; **Apollo Light** uses `apollo-light`.
+This app lives at `sonicterm/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme/tree/main/sonicterm). It keeps its own exact snapshots of the root palettes in `palette/`, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `sonicterm`. **Apollo Dark** is the public name for the unsuffixed `Apollo` compatibility theme; **Apollo Light** uses `apollo-light`.
 
 ## Architecture
 

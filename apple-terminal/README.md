@@ -3,17 +3,17 @@
 <p align="center">Apollo pairs a near-black, warm-contrast dark profile with Apollo Light's warm paper canvas for Apple Terminal.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-apple-terminal"><img alt="Preview" src="https://img.shields.io/badge/preview-explore-fabd2f?style=for-the-badge&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&amp;style=for-the-badge&amp;label=CI&amp;labelColor=141617&amp;color=b8bb26"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=apple-terminal"><img alt="Latest GitHub release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=apple-terminal-v*&amp;display_name=tag&amp;sort=semver&amp;style=for-the-badge&amp;label=release&amp;labelColor=141617&amp;color=d3869b"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-apple-terminal"><img alt="Preview" src="https://img.shields.io/badge/preview-explore-fabd2f?style=for-the-badge&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&amp;style=for-the-badge&amp;label=CI&amp;labelColor=141617&amp;color=b8bb26"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=apple-terminal"><img alt="Latest GitHub release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=apple-terminal-v*&amp;display_name=tag&amp;sort=semver&amp;style=for-the-badge&amp;label=release&amp;labelColor=141617&amp;color=d3869b"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-83a598?style=for-the-badge&amp;labelColor=141617"></a>
   <a href="https://support.apple.com/guide/terminal/welcome/mac"><img alt="Target: Apple Terminal on macOS" src="https://img.shields.io/badge/target-Apple%20Terminal%20%C2%B7%20macOS-fb4934?style=for-the-badge&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/blob/main/palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-8ec07c?style=for-the-badge&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/blob/main/palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-8ec07c?style=for-the-badge&amp;labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-apple-terminal"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/apple-terminal.svg" alt="Simulated dark Apollo preview for Apple Terminal"></a>
-  <a href="https://apollo-theme.github.io/#app-apple-terminal-light"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/apple-terminal-light.svg" alt="Simulated Apollo Light preview for Apple Terminal"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-apple-terminal"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/apple-terminal.svg" alt="Simulated dark Apollo preview for Apple Terminal"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-apple-terminal-light"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/apple-terminal-light.svg" alt="Simulated Apollo Light preview for Apple Terminal"></a>
 </p>
 <p align="center"><sub><strong>Simulated previews.</strong> Rendered output may vary by font and platform.</sub></p>
 
@@ -24,13 +24,13 @@
 Clone the Apollo Theme repository once; the command is safe to rerun:
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 The profiles are then at `~/.config/apollo-theme/apple-terminal/Apollo.terminal` (Apollo Dark) and `~/.config/apollo-theme/apple-terminal/Apollo Light.terminal` (Apollo Light). To skip the clone, download a single file instead:
 
-- https://raw.githubusercontent.com/apollo-theme/apollo-theme/main/apple-terminal/Apollo.terminal
-- https://raw.githubusercontent.com/apollo-theme/apollo-theme/main/apple-terminal/Apollo%20Light.terminal
+- https://raw.githubusercontent.com/apollo-dev-tools/apollo-theme/main/apple-terminal/Apollo.terminal
+- https://raw.githubusercontent.com/apollo-dev-tools/apollo-theme/main/apple-terminal/Apollo%20Light.terminal
 
 Then import one or both profiles, either from **Terminal → Settings → Profiles → … → Import…** or by opening the files:
 

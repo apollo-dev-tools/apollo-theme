@@ -2,7 +2,7 @@
 
 ## Location
 
-This app lives at `wezterm/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme/tree/main/wezterm). It keeps its own exact snapshots of the root palettes in `palette/`, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `wezterm`. Generated scheme metadata uses `origin_url = "https://github.com/apollo-theme/apollo-theme/tree/main/wezterm"`. **Apollo Dark** is the public name for the unsuffixed `Apollo` compatibility scheme; **Apollo Light** uses `Apollo Light` / `apollo-light`.
+This app lives at `wezterm/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme/tree/main/wezterm). It keeps its own exact snapshots of the root palettes in `palette/`, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `wezterm`. Generated scheme metadata uses `origin_url = "https://github.com/apollo-dev-tools/apollo-theme/tree/main/wezterm"`. **Apollo Dark** is the public name for the unsuffixed `Apollo` compatibility scheme; **Apollo Light** uses `Apollo Light` / `apollo-light`.
 
 ## Architecture
 

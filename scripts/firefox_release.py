@@ -15,7 +15,7 @@ from app_release import write_checksums
 ROOT = Path(__file__).resolve().parents[1]
 FIREFOX = ROOT / "firefox"
 TAG_PATTERN = re.compile(r"firefox-v(\d+\.\d+\.\d+)")
-REPOSITORY = "apollo-theme/apollo-theme"
+REPOSITORY = "apollo-dev-tools/apollo-theme"
 GECKO_IDS = {
     Path("manifest.json"): "humble-apollo@d0n9x1n",
     Path("variants/light/manifest.json"): "apollo-light@d0n9x1n",

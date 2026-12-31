@@ -2,7 +2,7 @@
 
 ## Project
 
-This app lives at `firefox/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). It keeps its own palette snapshot, generates, checks, and tests standalone from this folder, and is validated by the root CI job `firefox`. The monorepo's root `tests/test_firefox_monorepo.py` covers the release workflow wiring. It contains **Apollo Theme** and **Apollo Light Theme** for Firefox, two separately installable static Firefox WebExtension themes using Manifest V2. There is no runtime JavaScript, background process, CSS, network access, or persistent state. Firefox renders browser chrome from each manifest's `theme.colors` object; static Firefox themes cannot bundle two themes in one manifest.
+This app lives at `firefox/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). It keeps its own palette snapshot, generates, checks, and tests standalone from this folder, and is validated by the root CI job `firefox`. The monorepo's root `tests/test_firefox_monorepo.py` covers the release workflow wiring. It contains **Apollo Theme** and **Apollo Light Theme** for Firefox, two separately installable static Firefox WebExtension themes using Manifest V2. There is no runtime JavaScript, background process, CSS, network access, or persistent state. Firefox renders browser chrome from each manifest's `theme.colors` object; static Firefox themes cannot bundle two themes in one manifest.
 
 Both manifests are deterministic generated output. The implementation is:
 
@@ -12,7 +12,7 @@ Both manifests are deterministic generated output. The implementation is:
 - `scripts/check.py`: validates both snapshot hashes, palette membership, text contrast, restricted colors, accents, and generated output.
 - `tests/test_theme.py`: focused stdlib-only regression tests that read only files in this folder.
 
-The npm package is `apollo-theme`; `package.json` `repository` points at `https://github.com/apollo-theme/apollo-theme.git` with `directory: firefox`. The display names are `Apollo Theme` and `Apollo Light Theme`.
+The npm package is `apollo-theme`; `package.json` `repository` points at `https://github.com/apollo-dev-tools/apollo-theme.git` with `directory: firefox`. The display names are `Apollo Theme` and `Apollo Light Theme`.
 
 ## Immutable compatibility identity
 
@@ -71,6 +71,6 @@ Manifest V2 does not provide general error, warning, success, or information rol
 
 ## Packaging and release
 
-Package metadata and both manifest versions must match. Releases are tagged `firefox-vX.Y.Z` on the monorepo and built by the root `.github/workflows/firefox-release.yml`, which runs the root `scripts/firefox_release.py` to require the tag version to match all three values and both Gecko GUIDs to be unchanged. Users install the unsigned ZIPs from `https://github.com/apollo-theme/apollo-theme/releases?q=firefox`. `npm run build` creates separate dark and light ZIPs, each containing only its own manifest. ZIP and XPI artifacts are ignored and must not be committed. CI and release workflows use `npm ci` and the committed lockfile.
+Package metadata and both manifest versions must match. Releases are tagged `firefox-vX.Y.Z` on the monorepo and built by the root `.github/workflows/firefox-release.yml`, which runs the root `scripts/firefox_release.py` to require the tag version to match all three values and both Gecko GUIDs to be unchanged. Users install the unsigned ZIPs from `https://github.com/apollo-dev-tools/apollo-theme/releases?q=firefox`. `npm run build` creates separate dark and light ZIPs, each containing only its own manifest. ZIP and XPI artifacts are ignored and must not be committed. CI and release workflows use `npm ci` and the committed lockfile.
 
 Permanent Firefox installation requires separate Mozilla signing for each identity. GitHub release ZIPs are unsigned and do not prove marketplace availability. AMO publishing is not part of a release. Do not push, tag, create a release, transfer/rename GitHub resources, sign, or publish to AMO unless the maintainer explicitly requests that external action.

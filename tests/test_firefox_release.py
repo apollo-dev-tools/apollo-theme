@@ -116,7 +116,7 @@ class ReleaseNotesTests(unittest.TestCase):
         self.assertNotIn("Unrelated VS Code change", notes)
         self.assertNotIn("First Firefox change", notes)
         self.assertIn(
-            "**Full Changelog**: https://github.com/apollo-theme/apollo-theme/compare/firefox-v1.0.0...firefox-v1.0.1",
+            "**Full Changelog**: https://github.com/apollo-dev-tools/apollo-theme/compare/firefox-v1.0.0...firefox-v1.0.1",
             notes,
         )
 
@@ -151,7 +151,7 @@ class ReleaseNotesTests(unittest.TestCase):
         self.assertIn("- Second monorepo change (", notes)
         self.assertNotIn("Imported release", notes)
         self.assertIn(
-            "**Full Changelog**: https://github.com/apollo-theme/apollo-theme/compare/firefox-v1.1.1...firefox-v1.1.3",
+            "**Full Changelog**: https://github.com/apollo-dev-tools/apollo-theme/compare/firefox-v1.1.1...firefox-v1.1.3",
             notes,
         )
 

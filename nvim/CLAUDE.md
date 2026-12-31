@@ -1,6 +1,6 @@
 # Neovim Apollo Theme
 
-This app lives at `nvim/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). It keeps its own palette snapshot and runs standalone; the root CI job `nvim` validates it.
+This app lives at `nvim/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). It keeps its own palette snapshot and runs standalone; the root CI job `nvim` validates it.
 
 ## Commands
 

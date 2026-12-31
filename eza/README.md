@@ -3,30 +3,30 @@
 <p align="center">Apollo gives eza warm, high-contrast file listings while preserving normal color-variable precedence.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-eza"><img alt="Preview" src="https://img.shields.io/badge/status-Preview-fabd2f?style=flat-square&labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&style=flat-square&label=CI&labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=eza"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=eza-v*&display_name=tag&sort=semver&style=flat-square&label=Release&color=d3869b&labelColor=141617"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-eza"><img alt="Preview" src="https://img.shields.io/badge/status-Preview-fabd2f?style=flat-square&labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&style=flat-square&label=CI&labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=eza"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=eza-v*&display_name=tag&sort=semver&style=flat-square&label=Release&color=d3869b&labelColor=141617"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-b8bb26?style=flat-square&labelColor=141617"></a>
   <a href="https://github.com/eza-community/eza"><img alt="eza 0.23.5 or newer" src="https://img.shields.io/badge/eza-0.23.5%2B-83a598?style=flat-square&labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical Apollo palette" src="https://img.shields.io/badge/palette-canonical-8ec07c?style=flat-square&labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-eza"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/eza.svg" alt="Simulated eza Apollo Dark preview"></a>
-  <a href="https://apollo-theme.github.io/#app-eza-light"><img src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/eza-light.svg" alt="Simulated eza Apollo Light preview"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-eza"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/eza.svg" alt="Simulated eza Apollo Dark preview"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-eza-light"><img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/eza-light.svg" alt="Simulated eza Apollo Light preview"></a>
 </p>
 <p align="center"><em>Simulated preview. File metadata, terminal rendering, and color-variable overrides may vary.</em></p>
 
 Apollo Dark preserves the root `theme.yml` and existing root configuration-directory selector for compatibility. Apollo Light is the explicit `light/theme.yml` companion. Both match eza's fixed filename within whichever `EZA_CONFIG_DIR` you select and style core file kinds, permissions, sizes, users, links, Git state, and metadata without replacing filename or extension mappings.
 
-Source: <https://github.com/apollo-theme/apollo-theme/tree/main/eza>
+Source: <https://github.com/apollo-dev-tools/apollo-theme/tree/main/eza>
 
 ## Install
 
 Clone the shared Apollo Theme checkout once; it is reused by every app that reads from `~/.config/apollo-theme`. This does not replace `~/.config/eza/theme.yml` or change existing color variables:
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 Then select Apollo Dark for future login shells:

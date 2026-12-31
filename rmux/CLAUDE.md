@@ -1,6 +1,6 @@
 # RMUX Apollo theme development
 
-- This app lives at `rmux/` in the `apollo-theme/apollo-theme` monorepo (<https://github.com/apollo-theme/apollo-theme/tree/main/rmux>), separate from `tmux/` by project decision. It is validated by the root CI job `rmux`.
+- This app lives at `rmux/` in the `apollo-dev-tools/apollo-theme` monorepo (<https://github.com/apollo-dev-tools/apollo-theme/tree/main/rmux>), separate from `tmux/` by project decision. It is validated by the root CI job `rmux`.
 - `palette/apollo.json` and `palette/apollo-light.json` are this app's own exact snapshots of the canonical palettes. Update pinned SHA-256 values only when deliberately refreshing them.
 - It runs standalone from its folder: `cd rmux && python3 scripts/generate.py --check && python3 -m unittest discover -s tests`.
 - Edit `scripts/generate.py`, not generated `apollo-rmux.conf` or `apollo-rmux-light.conf`.

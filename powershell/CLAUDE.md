@@ -1,6 +1,6 @@
 # PowerShell Apollo theme development
 
-This app lives at `powershell/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme). It keeps its own palette snapshot and runs standalone from this folder (`cd powershell && python3 scripts/generate.py --check && python3 -m unittest discover -s tests`); the root CI job `powershell` validates it.
+This app lives at `powershell/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme). It keeps its own palette snapshot and runs standalone from this folder (`cd powershell && python3 scripts/generate.py --check && python3 -m unittest discover -s tests`); the root CI job `powershell` validates it.
 
 - `palette/apollo.json` and `palette/apollo-light.json` are exact canonical snapshots. Update pinned SHA-256 values only when deliberately refreshing them.
 - Edit `scripts/generate.py`, not generated module/profile files. Keep one module and the existing GUID.

@@ -17,7 +17,7 @@ from pathlib import Path
 from common import APPS, ROOT
 
 TAG_PATTERN = re.compile(r"([a-z0-9-]+)-v(\d+\.\d+\.\d+)")
-REPOSITORY = "apollo-theme/apollo-theme"
+REPOSITORY = "apollo-dev-tools/apollo-theme"
 # Files left out of every app zip: generation, tests, repository plumbing, and
 # any dot-prefixed path.
 DEV_PARTS = {"scripts", "tests", "palette", "CLAUDE.md", "package-lock.json"}

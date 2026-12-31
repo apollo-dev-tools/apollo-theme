@@ -3,17 +3,17 @@
 <p align="center">A standalone, theme-only RMUX configuration built with the canonical Apollo palette.</p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-rmux"><img alt="Preview" src="https://img.shields.io/badge/Preview-Website-d3869b?style=flat-square&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-theme/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;labelColor=141617"></a>
-  <a href="https://github.com/apollo-theme/apollo-theme/releases?q=rmux"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-theme/apollo-theme?filter=rmux-v*&amp;sort=semver&amp;style=flat-square&amp;label=Release&amp;labelColor=141617&amp;color=b8bb26"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-rmux"><img alt="Preview" src="https://img.shields.io/badge/Preview-Website-d3869b?style=flat-square&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/apollo-dev-tools/apollo-theme/ci.yml?branch=main&amp;style=flat-square&amp;label=CI&amp;labelColor=141617"></a>
+  <a href="https://github.com/apollo-dev-tools/apollo-theme/releases?q=rmux"><img alt="Latest Release" src="https://img.shields.io/github/v/release/apollo-dev-tools/apollo-theme?filter=rmux-v*&amp;sort=semver&amp;style=flat-square&amp;label=Release&amp;labelColor=141617&amp;color=b8bb26"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-b8bb26?style=flat-square&amp;labelColor=141617"></a>
   <a href="apollo-rmux.conf"><img alt="Target RMUX" src="https://img.shields.io/badge/Target-RMUX-83a598?style=flat-square&amp;labelColor=141617"></a>
   <a href="palette/apollo.json"><img alt="Canonical palette" src="https://img.shields.io/badge/palette-canonical-fabd2f?style=flat-square&amp;labelColor=141617"></a>
 </p>
 
 <p align="center">
-  <a href="https://apollo-theme.github.io/#app-rmux"><img alt="RMUX Apollo Dark simulated preview" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/rmux.svg" width="900"></a>
-  <a href="https://apollo-theme.github.io/#app-rmux-light"><img alt="RMUX Apollo Light simulated preview" src="https://raw.githubusercontent.com/apollo-theme/apollo-theme.github.io/main/previews/rmux-light.svg" width="900"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-rmux"><img alt="RMUX Apollo Dark simulated preview" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/rmux.svg" width="900"></a>
+  <a href="https://apollo-dev-tools.github.io/#app-rmux-light"><img alt="RMUX Apollo Light simulated preview" src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/previews/rmux-light.svg" width="900"></a>
 </p>
 
 <p align="center"><em>Simulated preview — terminal fonts and rendering can change the final appearance.</em></p>
@@ -22,14 +22,14 @@
 
 RMUX keeps its own `rmux/` folder, separate from the tmux theme. Apollo Dark preserves the existing unsuffixed `apollo-rmux.conf` artifact and default selector for compatibility. Apollo Light is the explicit `apollo-rmux-light.conf` companion. Both contain only RMUX/tmux-compatible color options; neither copies status content, key bindings, prefixes, commands, hooks, or unrelated RMUX configuration. Source exactly one variant at a time.
 
-Source: <https://github.com/apollo-theme/apollo-theme/tree/main/rmux>
+Source: <https://github.com/apollo-dev-tools/apollo-theme/tree/main/rmux>
 
 ## Install
 
 Clone the shared Apollo Theme checkout once; it is reused by every app that reads from `~/.config/apollo-theme`:
 
 ```sh
-[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-theme/apollo-theme "$HOME/.config/apollo-theme"
+[ -d "$HOME/.config/apollo-theme/.git" ] || git clone https://github.com/apollo-dev-tools/apollo-theme "$HOME/.config/apollo-theme"
 ```
 
 Then add Apollo Dark to your RMUX configuration (`~/.rmux.conf`) so future daemons load it:

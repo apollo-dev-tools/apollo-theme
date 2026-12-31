@@ -1,6 +1,6 @@
 # Repository guidance
 
-This app lives at `xcode/` in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme/tree/main/xcode). It publishes Apollo Dark (the unsuffixed `Apollo` compatibility theme) and Apollo Light for Xcode, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `xcode`. Both files under `palette/` are exact canonical snapshots; `Apollo.xccolortheme` and `Apollo Light.xccolortheme` are generated and committed.
+This app lives at `xcode/` in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme/tree/main/xcode). It publishes Apollo Dark (the unsuffixed `Apollo` compatibility theme) and Apollo Light for Xcode, runs standalone from this folder with only Python's standard library, and is validated by the root CI job `xcode`. Both files under `palette/` are exact canonical snapshots; `Apollo.xccolortheme` and `Apollo Light.xccolortheme` are generated and committed.
 
 ## Architecture
 
